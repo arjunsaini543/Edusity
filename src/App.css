@@ -2,6 +2,10 @@
 body {
   background: #f9f9f9;
 }
+/* .navbar * {
+  color: white !important;
+} */
+
 .contact-btn {
   display: inline-block;
   padding: 6px 20px;

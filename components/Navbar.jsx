@@ -21,7 +21,9 @@ const Navbar = () => {
     <>
       <nav
         className={`navbar navbar-expand-lg ${
-          sticky ? "bg-white shadow-sm fixed-top" : "bg-transparent"
+          sticky
+            ? "bg-white text-white shadow-sm fixed-top"
+            : "bg-transparent text-white"
         }`}
       >
         <div className="container-fluid">
